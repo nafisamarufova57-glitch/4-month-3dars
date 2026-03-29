@@ -1,0 +1,3 @@
+function soz(word) {
+//   // code...
+// }
